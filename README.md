@@ -1,25 +1,29 @@
-Hi, I’m **Farnam** — a Computer Science student at **Shahid Beheshti University** (formerly Melli University of Iran).
+# Farnam
 
-Most of my time goes into designing backend systems, studying math, and digging into how things actually work under the hood. 
-### What I’m working on right now
+Computer Science student at **Shahid Beheshti University**, (formerly Melli University of Iran).
+I have a passion in low level programming, and full stack software engineering (from nothing to a professional application)
 
-- **Mathia** — A desktop application that compiles down transcribed lecture notes into HTML study guides.
-- **Enterprise Backend Systems** — Architecting multi tenant platforms with Java, Spring Boot, and PostgreSQL using Clean Architecture and Domain Driven Design.
-- Studying CS.
-### Tech Stack & Tools
+## Projects
 
-![Java](https://img.shields.io/badge/Java-black?style=for-the-badge&logo=openjdk&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=orange) ![C++](https://img.shields.io/badge/C++-black?style=for-the-badge&logo=c%2B%2B&logoColor=cyan) ![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Shell-black?style=for-the-badge&logo=gnu-bash&logoColor=white)  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-black?style=for-the-badge&logo=springboot&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-black?style=for-the-badge&logo=fastapi&logoColor=009688) 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-black?style=for-the-badge&logo=docker&logoColor=257bd6) ![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git&logoColor=F05032)
-![LaTeX](https://img.shields.io/badge/LaTeX-black?style=for-the-badge&logo=latex&logoColor=008080)
+**[Mathia](https://github.com/farnamjhn/Mathia)** — Desktop application converting lecture transcripts into
+structured HTML study guide, written in Rust and Tauri.
 
-- **Languages:** Java, Rust, C++, Python, SQL, Bash
-- **Architecture & Practices:** Clean Architecture, DDD, Modular Monoliths, MVVM, OOP, Dependency injection
-- **Infrastructure & Systems:** Linux, Docker, Git, PostgreSQL, MySQL
+**Closed source projects** - Full stack enterprise systems written from scratch all by myself including their architecture, backend and frontend development, deployment and AI Integration. More informations about these Later!
 
-### Things I enjoy exploring
+**University Proejects** - [XClone](https://github.com/ArkheimGroup/XClone) (a full stack clone of X) and [breakout](https://github.com/farnamjhn/breakoutpp) are my projects for BP And AP courses.
 
-- Mathematics
-- Low-level systems programming and compilers
-- Cyber security 
+## Technical Skills
 
+| Area                 | Stack                      |
+| -------------------- | -------------------------- |
+| Programming language | Java, C, Rust, Python      |
+| Frameworks           | Spring Boot, Axum, FastAPI |
+| Infrastructure       | Linux, Docker, Git, CI/CD  |
+| DB                   | MySQL, Postgres SQL        |
+| Other                | LaTeX                      |
+> Note: I know some C++ but i mostly code with C conventions in it (i never use its upgrades!)
+> Items in rows from column 2 are sorted based on my skills in them.
+
+## Contact
+
+[Email](mailto:farnamjahangard@gmail.com) · [LinkedIn](https://www.linkedin.com/in/farnam-jahangard-1ba051414/) · [X](https://x.com/farnamjhn)
